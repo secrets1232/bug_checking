@@ -1,0 +1,148 @@
+[
+  {
+    "testcase": "TC_001",
+    "summary": "[Audio] Media sound not changed on LIMITER bar",
+    "status": "new",
+    "ai_score": 8.7,
+    "bug_id": null,
+  "attachment": "evidence_TC_001.png",
+  "detail": {
+      "testcase_id": "RNCDC_SWQT_Driver Information_ExtTemp_0004",
+      "status": "NEW",
+      "severity": "Major",
+      "assigned": "Long.nguyenhoang",
+      "submitted": "Long.nguyenhoang Jan 21 12:54",
+      "version": "261.02.21",
+      "description": "SW version: 261.02.21\nTH version: TH_0.60.14_artifact_pcu-r-dmz-back-test-harness-grpc-cf-udbg\n\nSteps:\n1. Launch TH: ...\n2. Launch RBVM: ...\n3. Launch FVM: ..."
+    }
+  },
+  {
+    "testcase": "TC_002",
+    "summary": "[UI] Button overlap on main screen",
+    "status": "duplicate",
+    "ai_score": 6.2,
+  "bug_id": ["SDVCCS-78766", "SDVCCS-62588", "SDVCCS-62662", "SDVCCS-75365"],
+  "attachment": "evidence_TC_002.png",
+  "detail": {
+      "testcase_id": "UI_OVERLAP_001",
+      "status": "DUPLICATE",
+      "severity": "Minor",
+      "assigned": "Nguyen.vanA",
+      "submitted": "Nguyen.vanA Jan 20 10:00",
+      "version": "260.01.10",
+      "description": "Steps to reproduce..."
+    },
+    "similarTickets": [
+      {"id": "SDVCCS-78766", "score": 82, "root": "[SWQT][Audio][RNCDC High] Log Success", "link": "#"},
+      {"id": "SDVCCS-62588", "score": 78, "root": "[SWQT][Audio][RNCDCHIGH] The sound ...", "link": "#"},
+      {"id": "SDVCCS-62662", "score": 75, "root": "[SWQT][Audio][RNCDCHIGH] Sound ID 2 ...", "link": "#"},
+      {"id": "SDVCCS-75365", "score": 70, "root": "[RNCDC][SWQT][Driver Information] Sound ...", "link": "#"}
+    ]
+  },
+  {
+    "testcase": "TC_003",
+    "summary": "[Performance] App freeze when loading large file",
+    "status": "exists",
+    "ai_score": 9.1,
+    "bug_id": 12345679,
+  "attachment": "evidence_TC_003.png",
+  "detail": {
+      "testcase_id": "PERF_FREEZE_001",
+      "status": "EXISTS",
+      "severity": "Critical",
+      "assigned": "Tran.b",
+      "submitted": "Tran.b Jan 19 09:00",
+      "version": "259.12.01",
+      "description": "Steps to reproduce..."
+    }
+  },
+  {
+    "testcase": "TC_004",
+    "summary": "[Network] Timeout error on login",
+    "status": "new",
+    "ai_score": 7.5,
+    "bug_id": null,
+  "attachment": "evidence_TC_004.png",
+  "detail": {
+      "testcase_id": "NET_TIMEOUT_001",
+      "status": "NEW",
+      "severity": "Major",
+      "assigned": "Le.c",
+      "submitted": "Le.c Jan 21 13:00",
+      "version": "261.02.21",
+      "description": "Steps to reproduce..."
+    }
+  },
+  {
+    "testcase": "TC_005",
+    "summary": "[Security] Password visible in logs",
+    "status": "new",
+    "ai_score": 9.5,
+    "bug_id": null,
+  "attachment": "evidence_TC_005.png",
+  "detail": {
+      "testcase_id": "SEC_LOG_001",
+      "status": "NEW",
+      "severity": "Critical",
+      "assigned": "Pham.d",
+      "submitted": "Pham.d Jan 21 13:10",
+      "version": "261.02.21",
+      "description": "Steps to reproduce..."
+    }
+  },
+  {
+    "testcase": "TC_006",
+    "summary": "[Crash] App crash on exit",
+    "status": "duplicate",
+    "ai_score": 7.9,
+    "bug_id": 12345680,
+  "attachment": "evidence_TC_006.png",
+  "detail": {
+      "testcase_id": "CRASH_EXIT_001",
+      "status": "DUPLICATE",
+      "severity": "Major",
+      "assigned": "Nguyen.e",
+      "submitted": "Nguyen.e Jan 18 15:00",
+      "version": "260.12.30",
+      "description": "Steps to reproduce..."
+    },
+    "similarTickets": [
+      {"id": "SDVCCS-78766", "score": 82, "root": "[SWQT][Audio][RNCDC High] Log Success", "link": "#"},
+      {"id": "SDVCCS-62588", "score": 78, "root": "[SWQT][Audio][RNCDCHIGH] The sound ...", "link": "#"}
+    ]
+  },
+  {
+    "testcase": "TC_007",
+    "summary": "[Audio] Media sound not changed on LIMITER bar",
+    "status": "new",
+    "ai_score": 8.7,
+    "bug_id": null,
+  "attachment": "evidence_TC_001.png",
+  "detail": {
+      "testcase_id": "RNCDC_SWQT_Driver Information_ExtTemp_0004",
+      "status": "NEW",
+      "severity": "Major",
+      "assigned": "Long.nguyenhoang",
+      "submitted": "Long.nguyenhoang Jan 21 12:54",
+      "version": "261.02.21",
+      "description": "(Precondition)\r\n\r\n1. AIVI2 system is On.\\\\\r\n2. Set configuration parameter:\\\\\r\nEE~_architecture = 1 (C1AHSevo) set)\\\\\r\n3. Device~_1 (support CarPlay) is connected to HU via USB\\\\\r\n4. Mic connected\\\\\r\n5. Google account added\\\\\r\n6. Network connected\\\\\r\n7. SPCX session is established and displaying\\\\\r\n8. Available FM station name Redwood 7 and Redwood 9~, FM Frequency list include station name displayed in Radio app\r\n\r\n\\\\\r\n\r\n(Action)\r\n\r\n1. Run Assistant \\\\\r\n2 Say \"Play Redwood 7 on FM \" (Say \"Play  on \" on MIC (request station on list but not playing one))\r\n\r\n\\\\\r\n\r\n(Expected result)\r\n\r\n2. Play Redwood 7\r\n\r\n\\\\\r\n\r\n(Actual)\r\n\r\n2. VR not recognized station name on Band name"
+    }
+  },
+  {
+    "testcase": "TC_008",
+    "summary": "[Audio] Media sound not changed on LIMITER bar",
+    "status": "new",
+    "ai_score": 8.7,
+    "bug_id": null,
+  "attachment": "evidence_TC_001.png",
+  "detail": {
+      "testcase_id": "RNCDC_SWQT_Driver Information_ExtTemp_0004",
+      "status": "NEW",
+      "severity": "Major",
+      "assigned": "Long.nguyenhoang",
+      "submitted": "Long.nguyenhoang Jan 21 12:54",
+      "version": "261.02.21",
+      "description": "(Precondition)\r\n\r\n1. AIVI2 system is On.\\\\\r\n2. Set configuration parameter:\\\\\r\nEE~_architecture = 1 (C1AHSevo) set)\\\\\r\n3. Device~_1 (support CarPlay) is connected to HU via USB\\\\\r\n4. Mic connected\\\\\r\n5. Google account added\\\\\r\n6. Network connected\\\\\r\n7. SPCX session is established and displaying\\\\\r\n8. Available FM station name Redwood 7 and Redwood 9~, FM Frequency list include station name displayed in Radio app\r\n\r\n\\\\\r\n\r\n(Action)\r\n\r\n1. Run Assistant \\\\\r\n2 Say \"Play Redwood 7 on FM \" (Say \"Play  on \" on MIC (request station on list but not playing one))\r\n\r\n\\\\\r\n\r\n(Expected result)\r\n\r\n2. Play Redwood 7\r\n\r\n\\\\\r\n\r\n(Actual)\r\n\r\n2. VR recognized station name on Band name"
+    }
+  }
+]

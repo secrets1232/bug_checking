@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "tracker": {
+    "id": 127965920,
+    "project": {
+      "id": 810,
+      "uri": "/project/810",
+      "name": "Renault A-IVI2"
+    },
+    "uri": "/tracker/127965920",
+    "name": "FIT.Dummy.Defect"
+  },
+  "status": {
+    "id": 1,
+    "name": "New",
+    "labelId": 7
+  },
+  "submitter": {
+    "id": 36798,
+    "uri": "/user/36798",
+    "name": "quynh4.nguyen"
+  },
+  "descFormat": "Wiki",
+  "name": "[SWQT][AIVI2 MyF5][VR/VPA][For Test Only] Quynh4.Nguyen bug with attachment",
+  "testCaseID": [
+    {
+      "id": 18036130,
+      "uri": "/item/18036130",
+      "name": "VR/VPA_VPA Onboard(Vehicle actions)_Media_Media Use-Cases_0006",
+      "tracker": {
+        "id": 30095837,
+        "uri": "/category/30095837",
+        "name": "SWQT Test Case",
+        "keyName": "SWQT Test Case"
+      }
+    }
+  ],
+  "featureLevel1": [
+    {
+      "id": 12261454,
+      "uri": "/item/12261454",
+      "name": "VR/VPA",
+      "tracker": {
+        "id": 34320574,
+        "uri": "/category/34320574",
+        "name": "Feature Level 1",
+        "keyName": "Feature Level 1"
+      }
+    }
+  ],
+  "testCategory": [
+    {
+      "id": 2,
+      "name": "SWQT Test",
+      "description": "SWQT team",
+      "labelId": 1024
+    }
+  ],
+  "assignedTo": {
+    "id": 36798,
+    "uri": "/user/36798",
+    "name": "quynh4.nguyen"
+  },
+  "description": "(Precondition)\r\n\r\n1. AIVI2 system is On.\\\\\r\n2. Set configuration parameter:\\\\\r\nEE~_architecture = 1 (C1AHSevo) set)\\\\\r\n3. Device~_1 (support CarPlay) is connected to HU via USB\\\\\r\n4. Mic connected\\\\\r\n5. Google account added\\\\\r\n6. Network connected\\\\\r\n7. SPCX session is established and displaying\\\\\r\n8. Available FM station name Redwood 7 and Redwood 9~, FM Frequency list include station name displayed in Radio app\r\n\r\n\\\\\r\n\r\n(Action)\r\n\r\n1. Run Assistant \\\\\r\n2 Say \"Play Redwood 7 on FM \" (Say \"Play  on \" on MIC (request station on list but not playing one))\r\n\r\n\\\\\r\n\r\n(Expected result)\r\n\r\n2. Play Redwood 7\r\n\r\n\\\\\r\n\r\n(Actual)\r\n\r\n2. VR not recognized station name on Band name",
+  "versions": [
+    {
+      "id": 39410264,
+      "uri": "/item/39410264",
+      "name": "EGG.25.10.31",
+      "tracker": {
+        "id": 62498970,
+        "uri": "/category/62498970",
+        "name": "RN Release",
+        "keyName": "RN Release"
+      }
+    }
+  ],
+  "testEnvironment": [
+    {
+      "id": 6,
+      "name": "Target Board",
+      "labelId": 1013
+    }
+  ],
+  "hWVersion": [
+    {
+      "id": 2,
+      "name": "B2 Sample",
+      "labelId": 1029
+    }
+  ],
+  "reproducibility": {
+    "id": 1,
+    "name": "Always",
+    "description": "Fail 발생시, 3회 반복 test 수행\n->3회 모두 fail인 경우(100%)",
+    "labelId": 1012
+  },
+  "severity": {
+    "id": 3,
+    "name": "Minor",
+    "description": "맞춤법 오류, 글꼴, 위치 등 외관상 미미한 오류",
+    "labelId": 14
+  },
+  "testLocation": {
+    "id": 1,
+    "name": "Vietnam",
+    "labelId": 1030
+  },
+  "variant_Vehicle_Info": [
+    {
+      "id": 1,
+      "name": "Renault Full WW",
+      "labelId": 1031
+    }
+  ],
+  "bugPattern": {
+    "id": 1,
+    "name": "Functionality",
+    "labelId": 1040
+  },
+  "program": {
+    "id": 1,
+    "name": "A-IVI2 Android",
+    "labelId": 1045
+  }
+}
